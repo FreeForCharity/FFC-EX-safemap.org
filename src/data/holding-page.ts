@@ -40,4 +40,12 @@ export type HoldingPage = {
   openToOthers: boolean
 }
 
-export const holdingPage: HoldingPage | null = null
+export const holdingPage: HoldingPage | null = {
+  domain: 'safemap.org',
+  originalUser: 'SafeMap Inc, in New York, New York',
+  appliedOn: 'October 2023',
+  originalUse: '',
+  lastSeenWorking: '',
+  archiveUrl: '',
+  openToOthers: false,
+}
