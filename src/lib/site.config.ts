@@ -211,8 +211,8 @@ export const siteConfig: SiteConfig = {
   description: 'This web address, safemap.org, was registered for SafeMap in New York, New York.',
   shortDescription:
     'This web address, safemap.org, was registered for SafeMap in New York, New York.',
-  // The project address until this repository serves the domain itself (public/CNAME).
-  url: 'https://freeforcharity.github.io',
+  // Served at its own domain, named in public/CNAME.
+  url: 'https://safemap.org',
   twitterHandle: '',
   contactEmail: '',
   keywords: ['nonprofit', 'charity', 'SafeMap'],
